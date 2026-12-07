@@ -1,0 +1,12 @@
+# Build output
+*.o
+primes
+primes-i
+no-comment
+*.zip
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
