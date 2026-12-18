@@ -18,10 +18,27 @@ This started as a university assignment (FIT VUT, IJC course, 2024).
 
 Allocates a bitset for 666,000,000 numbers, runs the sieve and prints the last 10 primes below the limit. The elapsed time is written to `stderr`.
 
+The sieve runs in `O(n log log n)` time and uses `O(n)` memory.
+
 There are two builds of the same program:
 
 - `primes` - uses the macro version of the bitset
 - `primes-i` - uses `static inline` functions (`-DUSE_INLINE`)
+
+Example output (the last 10 primes below 666,000,000, printed in ascending order):
+
+```text
+665999813
+665999821
+665999827
+665999833
+665999869
+665999909
+665999911
+665999921
+665999933
+665999987
+```
 
 ### no-comment
 
